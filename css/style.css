@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff;
+}
+
+/* Header & Nav */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #fff;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    border-bottom: 1px solid #000;
+}
+
+.nav-links, .nav-cart {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex: 1;
+}
+
+.nav-cart {
+    justify-content: flex-end;
+}
+
+.nav-links li a, .nav-cart li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+}
+
+/* Banner */
+.img-banner img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+/* Sezione Titolo "Abbigliamento" */
+.before-product {
+    padding: 60px 5% 20px 5%;
+    background-color: #fff;
+}
+
+.before-product h3 {
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-left: 3px solid black;
+    padding-left: 15px;
+}
+
+/* Griglia Prodotti */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 40px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-decoration: none;
+    color: #000;
+}
+
+.product-image {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #f9f9f9;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hover-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.product-card:hover .hover-img {
+    opacity: 1;
+}
+
+/* Selettore Taglie */
+.size-selector {
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: bottom 0.3s ease;
+    z-index: 5;
+}
+
+.product-card:hover .size-selector {
+    bottom: 0;
+}
+
+.add-to-cart-btn {
+    background: none;
+    border: none;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.add-to-cart-btn:hover {
+    text-decoration: underline;
+}
+
+/* Taglia Prodotto */
+.product-info {
+    text-align: left;
+}
+
+.brand-name {
+    font-size: 10px;
+    color: #888;
+    letter-spacing: 2px;
+}
+
+.product-info h3 {
+    font-size: 14px;
+    margin: 5px 0;
+    text-transform: uppercase;
+}
+
+/* Carrello (Drawer) */
+.cart-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    z-index: 2000;
+}
+
+.cart-drawer {
+    position: fixed;
+    top: 0; right: -450px;
+    width: 400px; height: 100%;
+    background: #fff;
+    z-index: 2001;
+    padding: 40px;
+    transition: right 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-drawer.open { right: 0; }
+.cart-overlay.show { display: block; }
+
+.drawer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.close-btn {
+    font-size: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.order-btn {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: auto;
+}
+
+.cart-remove-btn {
+    font-size: 25px;
+    border: 0;
+    background-color: transparent;
+    cursor: pointer;
+    line-height: 0;
+    margin-left: auto;
+    display: block;
+}
+
+.cart-item {
+    margin: 20px 0;
+}
+
+#cart-items-container {
+    margin-bottom: 20px;
+}

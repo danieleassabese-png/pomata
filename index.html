@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>POMATA CLOTHING | Shop</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div id="cart-overlay" class="cart-overlay"></div>
+        
+        <div id="cart-drawer" class="cart-drawer">
+            <div class="drawer-header">
+                <span>CARRELLO</span>
+                <button id="close-cart" class="close-btn">&times;</button>
+            </div>
+
+            <div id="cart-items-container">
+                <p class="empty-msg">Il tuo carrello è vuoto.</p>
+            </div>
+
+            <div class="drawer-footer">
+                <div class="total-section">
+                    <span>TOTALE</span>
+                    <span id="cart-total">€0.00</span>
+                </div>
+                <button class="order-btn">PROCEDI ALL'ORDINE</button>
+            </div>
+        </div>
+        <header>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Info</a></li>
+                </ul>
+
+                 <div class="logo">
+                    <img src="images/logo.png" alt="logo brand">
+                </div>
+
+                <ul class="nav-cart">
+                    <li><a href="open-cart-link" id="open-cart-link">Carrello (0)</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="banner-iniziale">
+                <div class="img-banner">
+                    <img src="images/banner.png" alt="banner">
+                </div>
+            </section>
+            <section class="before-product">
+                <h3>Abbigliamento</h3>
+            </section>
+            <section class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/fekpa-fiore-front.webp" alt="Hoodie Front" class="img-main">
+                        <img src="images/felpa-fiore-back.webp" alt="Hoodie Back" class="img-hover">
+                        <div class="size-selector">
+                            <button class="add-to-cart-btn" data-size="XS" data-name="Felpa Fiore" data-price="20.00">XS</button>
+                            <button class="add-to-cart-btn" data-size="D" data-name="Felpa Fiore" data-price="20.00">S</button>
+                            <button class="add-to-cart-btn" data-size="M" data-name="Felpa Fiore" data-price="20.00">M</button>
+                            <button class="add-to-cart-btn" data-size="L" data-name="Felpa Fiore" data-price="20.00">L</button>
+                            <button class="add-to-cart-btn" data-size="XL" data-name="Felpa Fiore" data-price="20.00">XL</button>
+                            <button class="add-to-cart-btn" data-size="XXL" data-name="Felpa Fiore" data-price="20.00">XXL</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="brand-name">POMATA</span>
+                        <h3>Felpa "Ti Voglio bere"</h3>
+                        <p>€20.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/fekpa-fiore-front.webp" alt="Hoodie Front" class="img-main">
+                        <img src="images/felpa-fiore-back.webp" alt="Hoodie Back" class="img-hover">
+                        <div class="size-selector">
+                            <button class="add-to-cart-btn" data-size="XS" data-name="Felpa Fiore" data-price="20.00">XS</button>
+                            <button class="add-to-cart-btn" data-size="D" data-name="Felpa Fiore" data-price="20.00">S</button>
+                            <button class="add-to-cart-btn" data-size="M" data-name="Felpa Fiore" data-price="20.00">M</button>
+                            <button class="add-to-cart-btn" data-size="L" data-name="Felpa Fiore" data-price="20.00">L</button>
+                            <button class="add-to-cart-btn" data-size="XL" data-name="Felpa Fiore" data-price="20.00">XL</button>
+                            <button class="add-to-cart-btn" data-size="XXL" data-name="Felpa Fiore" data-price="20.00">XXL</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="brand-name">POMATA</span>
+                        <h3>Felpa "Ti Voglio bere"</h3>
+                        <p>€20.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/fekpa-fiore-front.webp" alt="Hoodie Front" class="img-main">
+                        <img src="images/felpa-fiore-back.webp" alt="Hoodie Back" class="img-hover">
+                        <div class="size-selector">
+                            <button class="add-to-cart-btn" data-size="XS" data-name="Felpa Fiore" data-price="20.00">XS</button>
+                            <button class="add-to-cart-btn" data-size="D" data-name="Felpa Fiore" data-price="20.00">S</button>
+                            <button class="add-to-cart-btn" data-size="M" data-name="Felpa Fiore" data-price="20.00">M</button>
+                            <button class="add-to-cart-btn" data-size="L" data-name="Felpa Fiore" data-price="20.00">L</button>
+                            <button class="add-to-cart-btn" data-size="XL" data-name="Felpa Fiore" data-price="20.00">XL</button>
+                            <button class="add-to-cart-btn" data-size="XXL" data-name="Felpa Fiore" data-price="20.00">XXL</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="brand-name">POMATA</span>
+                        <h3>Felpa "Ti Voglio bere"</h3>
+                        <p>€20.00</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <div id="modello-ordine" class="overlay-info" style="display:none">
+            <div class="modal-content">
+                <span id="close-modal">&times;</span>
+                <h2>Dati per la consegna</h2>
+                <form id="order-fromn" action="https://formspree.io/f/xwvwwkng" method="POST">
+                    <input type="text" name="Nome" placeholder="Nome e Cognome" required>
+                    <input type="text" name="Indirizzo" placeholder="Indirizzo completo" required>
+                    <input type="email" name="email" placeholder="Indirizzo Email" required>
+                    <input type="tel" name="Telefono" placeholder="Cellulare" required>
+                    <input type="hidden" name="Totale" id="modal-total-input">
+
+                    <p>Totale Ordine: <span id="total-info">€0.00</span></p>
+                    <button type="submit" class="confirm-btn">CONFERMA E INVIA ORDINE</button>
+                </form>
+            </div>
+        </div>
+        <script src="js/script.js"></script>
+    </body>
+</html>
