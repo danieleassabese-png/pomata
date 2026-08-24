@@ -454,6 +454,19 @@ nav {
     z-index: 2000;
 }
 
+.menu-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.45);
+    display: none;
+    z-index: 1040;
+}
+
+.menu-overlay.show {
+    display: block;
+}
+
 .cart-drawer {
     position: fixed;
     top: 0; right: -450px;
