@@ -45,8 +45,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(8px);
+    background-color: var(--white);
 }
 
 nav {
@@ -452,19 +451,6 @@ nav {
     background: rgba(0,0,0,0.45);
     display: none;
     z-index: 2000;
-}
-
-.menu-overlay {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,0.45);
-    display: none;
-    z-index: 1040;
-}
-
-.menu-overlay.show {
-    display: block;
 }
 
 .cart-drawer {
@@ -879,9 +865,8 @@ footer {
     .nav-links {
         position: fixed;
         top: 0;
-        left: -100%;
-        width: 80%;
-        max-width: 320px;
+        left: 0;
+        width: 100%;
         height: 100%;
         background: var(--white);
         flex-direction: column;
@@ -889,13 +874,13 @@ footer {
         align-items: flex-start;
         gap: 30px;
         padding: 40px 8%;
-        transition: left 0.35s ease;
+        transform: translateX(-100%);
+        transition: transform 0.35s ease;
         z-index: 1050;
-        box-shadow: 10px 0 30px rgba(0,0,0,0.1);
     }
 
     .nav-links.open {
-        left: 0;
+        transform: translateX(0);
     }
 
     .nav-links li a {

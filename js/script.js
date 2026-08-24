@@ -165,22 +165,17 @@ if (closePopup) {
 // 10. MENU MOBILE
 const menuToggle = document.getElementById('menu-toggle');
 const navLinks = document.querySelector('.nav-links');
-const menuOverlay = document.getElementById('menu-overlay');
 
 const closeMenu = () => {
     navLinks.classList.remove('open');
     menuToggle.classList.remove('open');
-    menuOverlay.classList.remove('show');
 };
 
-if (menuToggle && navLinks && menuOverlay) {
+if (menuToggle && navLinks) {
     menuToggle.addEventListener('click', () => {
         const isOpen = navLinks.classList.toggle('open');
         menuToggle.classList.toggle('open', isOpen);
-        menuOverlay.classList.toggle('show', isOpen);
     });
-
-    menuOverlay.addEventListener('click', closeMenu);
 
     navLinks.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', closeMenu);
