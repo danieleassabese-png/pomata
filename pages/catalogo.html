@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogo | POMATA CLOTHING</title>
+    <meta name="description" content="Scopri tutte le felpe POMATA Clothing: grafiche originali, stampe curate, taglie XS-XXL.">
+    <link rel="icon" href="../images/logo/logo-piccolo.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="drawer-header">
+            <span>CARRELLO</span>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+
+        <div id="cart-items-container">
+            <p class="empty-msg">Il tuo carrello è vuoto.</p>
+        </div>
+
+        <div class="drawer-footer">
+            <div class="total-section">
+                <span>TOTALE</span>
+                <span id="cart-total">€0.00</span>
+            </div>
+            <button class="order-btn">Richiedi disponibilità</button>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../pages/storia.html">Chi siamo</a></li>
+            </ul>
+
+            <div class="logo">
+                <img src="../images/logo/logo.jpeg" alt="logo brand">
+            </div>
+
+            <ul class="nav-cart">
+                <li><a href="#" class="open-cart-trigger">Carrello (0)</a></li>
+            </ul>
+
+            <button id="menu-toggle" class="menu-toggle" aria-label="Apri menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero-small">
+            <img src="../images/banner.png" alt="Catalogo POMATA">
+            <div class="hero-content">
+                <h1>La collezione</h1>
+                <p>Tutte le felpe disponibili, taglie XS&ndash;XXL.</p>
+            </div>
+        </section>
+
+        <section class="before-product">
+            <h3>Abbigliamento</h3>
+        </section>
+        <section class="product-grid" id="product-grid"></section>
+    </main>
+
+    <div class="overlay-info" style="display:none">
+        <div class="modal-content">
+            <span id="close-modal"><strong>&times;</strong></span>
+            <h2>Dati per la richiesta</h2>
+            <form id="order-from" action="https://formspree.io/f/xwvwwkng" method="POST">
+                <input type="text" name="Nome" placeholder="Nome e Cognome" required>
+                <input type="text" name="Indirizzo" placeholder="Indirizzo completo" required>
+                <input type="email" name="email" placeholder="Indirizzo Email" required>
+                <input type="tel" name="Telefono" placeholder="Cellulare" required>
+                <input type="hidden" name="Totale" id="modal-total-input">
+
+                <p>Totale Ordine: <span id="total-info">€0.00</span></p>
+                <button type="submit" class="confirm-btn">Invia richiesta</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="content-footer">
+            <img src="../images/logo/logo-piccolo.png" alt="logo-piccolo">
+            <h1>Per ogni occasione</h1>
+            <div class="link-footer">
+                <h2>Link utili</h2>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li><a href="storia.html">Scopri chi siamo</a></li>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="#" class="open-cart-trigger">Carrello</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 POMATA Clothing. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script src="../js/products.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
