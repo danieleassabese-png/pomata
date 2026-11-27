@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodotto | POMATA CLOTHING</title>
+    <meta name="description" content="Scheda prodotto POMATA Clothing.">
+    <link rel="icon" href="../images/logo/logo-piccolo.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<!-- Pagina dettaglio unica per felpe e t-shirt: si apre con prodotto.html?id=ID_DEL_PRODOTTO
+     Il layout (felpa o t-shirt) si sceglie in automatico dalla "category" in js/products.js -->
+<body class="page-gray" data-page="">
+
+    <main>
+        <section class="hero hero-small">
+            <img src="../images/banner.png" alt="" style="object-position: center 45%">
+            <div class="hero-content">
+                <h1 id="detail-hero-title">&nbsp;</h1>
+                <p id="detail-hero-sub"></p>
+            </div>
+        </section>
+
+        <div id="product-detail"></div>
+    </main>
+
+    <script src="../js/layout.js"></script>
+    <script src="../js/products.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

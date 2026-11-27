@@ -3,142 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chi siamo | POMATA CLOTHING</title>
+    <title>Storia | POMATA CLOTHING</title>
     <meta name="description" content="La storia di POMATA Clothing: grafiche originali, piccoli lotti, cura del dettaglio in ogni felpa.">
     <link rel="icon" href="../images/logo/logo-piccolo.png">
     <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
-
-    <div id="cart-overlay" class="cart-overlay"></div>
-
-    <div id="cart-drawer" class="cart-drawer">
-        <div class="drawer-header">
-            <span>CARRELLO</span>
-            <button id="close-cart" class="close-btn">&times;</button>
-        </div>
-
-        <div id="cart-items-container">
-            <p class="empty-msg">Il tuo carrello è vuoto.</p>
-        </div>
-
-        <div class="drawer-footer">
-            <div class="total-section">
-                <span>TOTALE</span>
-                <span id="cart-total">€0.00</span>
-            </div>
-            <button class="order-btn">Richiedi disponibilità</button>
-        </div>
-    </div>
-
-    <header>
-        <nav>
-            <ul class="nav-links">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../pages/catalogo.html">Catalogo</a></li>
-            </ul>
-
-            <div class="logo">
-                <img src="../images/logo/logo.jpeg" alt="logo brand">
-            </div>
-
-            <ul class="nav-cart">
-                <li><a href="#" class="open-cart-trigger">Carrello (0)</a></li>
-            </ul>
-
-            <button id="menu-toggle" class="menu-toggle" aria-label="Apri menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </nav>
-    </header>
-
-    <div id="menu-overlay" class="menu-overlay"></div>
-    <div id="mobile-menu" class="mobile-menu">
-        <ul>
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="../pages/catalogo.html">Catalogo</a></li>
-        </ul>
-    </div>
+<body class="page-gray" data-page="storia">
 
     <main>
-        <section class="story-hero">
-            <span class="eyebrow">Chi siamo</span>
-            <h1>Vestiti che raccontano qualcosa</h1>
-        </section>
-
-        <section class="story-body">
-            <p>POMATA nasce da un'idea semplice: i vestiti non devono solo coprire, devono dire qualcosa. Ogni felpa parte da un disegno fatto a mano, prima di diventare una stampa, prima di diventare un capo che porti ogni giorno.</p>
-            <p>Non produciamo in serie infinite. Lavoriamo per piccoli lotti, curando ogni fase &mdash; dalla scelta del tessuto alla stampa &mdash; perché ogni pezzo che esce da POMATA sia qualcosa in cui crediamo davvero.</p>
-            <p>Il nome nasce da un gioco: qualcosa di quotidiano, semplice, che usi senza pensarci ma che ti cambia la giornata. È lo stesso spirito con cui disegniamo ogni collezione: per ogni occasione, senza prendersi troppo sul serio.</p>
-        </section>
-
-        <section class="split-section">
-            <img src="../images/felpa-bere-back.webp" alt="Dettaglio felpa POMATA">
-            <div class="split-text">
-                <span class="eyebrow">La community</span>
-                <h2>Fatta da chi la indossa</h2>
-                <p>Ogni grafica nasce da storie vere, da chi ci scrive, da chi ci segue e ci propone idee. POMATA è tanto quanto ci mettiamo noi, quanto ci mette chi la porta addosso.</p>
-                <a href="catalogo.html" class="btn btn-dark">Vai al catalogo</a>
+        <section class="hero hero-small">
+            <img src="../images/banner.png" alt="" style="object-position: center 40%">
+            <div class="hero-content">
+                <h1>Storia</h1>
+                <p>Vestiti che raccontano qualcosa.</p>
             </div>
         </section>
 
-        <section class="before-product">
-            <h3>I nostri valori</h3>
+        <section class="container section">
+            <div class="section-title">
+                <div class="section-title-text">
+                    <h2>Chi siamo</h2>
+                    <p>Da un'idea semplice</p>
+                </div>
+                <span class="section-rule"></span>
+            </div>
+
+            <div class="story-body">
+                <p>POMATA nasce da un'idea semplice: i vestiti non devono solo coprire, devono dire qualcosa. Ogni felpa parte da un disegno fatto a mano, prima di diventare una stampa, prima di diventare un capo che porti ogni giorno.</p>
+                <p>Non produciamo in serie infinite. Lavoriamo per piccoli lotti, curando ogni fase &mdash; dalla scelta del tessuto alla stampa &mdash; perché ogni pezzo che esce da POMATA sia qualcosa in cui crediamo davvero.</p>
+                <p>Il nome nasce da un gioco: qualcosa di quotidiano, semplice, che usi senza pensarci ma che ti cambia la giornata. È lo stesso spirito con cui disegniamo ogni collezione: per ogni occasione, senza prendersi troppo sul serio.</p>
+            </div>
         </section>
-        <section class="values-grid">
-            <div class="value-card">
-                <span class="value-num">01</span>
-                <h3>Qualità prima di tutto</h3>
-                <p>Tessuti pesanti, cuciture solide, stampe che non si rovinano al primo lavaggio.</p>
+
+        <section class="feature-band">
+            <div class="feature-card">
+                <img src="../images/felpa-bere-back.webp" alt="Dettaglio felpa POMATA" loading="lazy">
+                <div class="feature-text">
+                    <h2 class="rule-title"><span>Fatta da chi la indossa</span></h2>
+                    <p>Ogni grafica nasce da storie vere, da chi ci scrive, da chi ci segue e ci propone idee. POMATA è tanto quanto ci mettiamo noi, quanto ci mette chi la porta addosso.</p>
+                    <a href="felpe.html" class="pill pill-dark">Vai alle felpe</a>
+                </div>
             </div>
-            <div class="value-card">
-                <span class="value-num">02</span>
-                <h3>Piccoli lotti</h3>
-                <p>Produciamo in quantità limitate per mantenere controllo su ogni dettaglio, dalla stampa al packaging.</p>
+        </section>
+
+        <section class="container section">
+            <div class="section-title reverse">
+                <div class="section-title-text">
+                    <h2>I nostri valori</h2>
+                    <p>Quello in cui crediamo</p>
+                </div>
+                <span class="section-rule"></span>
             </div>
-            <div class="value-card">
-                <span class="value-num">03</span>
-                <h3>Grafiche originali</h3>
-                <p>Ogni disegno è nostro, fatto a mano prima di diventare una stampa. Niente stock, niente copie.</p>
+            <div class="values-grid">
+                <div class="value-card">
+                    <span class="value-num">01</span>
+                    <h3>Qualità prima di tutto</h3>
+                    <p>Tessuti pesanti, cuciture solide, stampe che non si rovinano al primo lavaggio.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-num">02</span>
+                    <h3>Piccoli lotti</h3>
+                    <p>Produciamo in quantità limitate per mantenere controllo su ogni dettaglio, dalla stampa al packaging.</p>
+                </div>
+                <div class="value-card">
+                    <span class="value-num">03</span>
+                    <h3>Grafiche originali</h3>
+                    <p>Ogni disegno è nostro, fatto a mano prima di diventare una stampa. Niente stock, niente copie.</p>
+                </div>
             </div>
         </section>
     </main>
 
-    <div class="overlay-info" style="display:none">
-        <div class="modal-content">
-            <span id="close-modal"><strong>&times;</strong></span>
-            <h2>Dati per la richiesta</h2>
-            <form id="order-from" action="https://formspree.io/f/xwvwwkng" method="POST">
-                <input type="text" name="Nome" placeholder="Nome e Cognome" required>
-                <input type="text" name="Indirizzo" placeholder="Indirizzo completo" required>
-                <input type="email" name="email" placeholder="Indirizzo Email" required>
-                <input type="tel" name="Telefono" placeholder="Cellulare" required>
-                <input type="hidden" name="Totale" id="modal-total-input">
-
-                <p>Totale Ordine: <span id="total-info">€0.00</span></p>
-                <button type="submit" class="confirm-btn">Invia richiesta</button>
-            </form>
-        </div>
-    </div>
-
-    <footer>
-        <div class="content-footer">
-            <img src="../images/logo/logo-piccolo.png" alt="logo-piccolo">
-            <h1>Per ogni occasione</h1>
-            <div class="link-footer">
-                <h2>Link utili</h2>
-                <ul style="list-style: none; padding: 0; margin: 0;">
-                    <li><a href="catalogo.html">Catalogo</a></li>
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="#" class="open-cart-trigger">Carrello</a></li>
-                </ul>
-            </div>
-        </div>
-        <p class="footer-bottom">&copy; 2026 POMATA Clothing. Tutti i diritti riservati.</p>
-    </footer>
-
+    <script src="../js/layout.js"></script>
     <script src="../js/products.js"></script>
     <script src="../js/script.js"></script>
 </body>

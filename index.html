@@ -4,132 +4,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>POMATA CLOTHING | Streetwear per ogni occasione</title>
-    <meta name="description" content="POMATA Clothing — felpe streetwear disegnate e stampate con cura, per ogni occasione. Scopri la collezione.">
+    <meta name="description" content="POMATA Clothing — felpe e t-shirt streetwear disegnate e stampate con cura, per ogni occasione. Scopri la collezione.">
     <link rel="icon" href="images/logo/logo-piccolo.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-
-    <div id="cart-overlay" class="cart-overlay"></div>
-
-    <div id="cart-drawer" class="cart-drawer">
-        <div class="drawer-header">
-            <span>CARRELLO</span>
-            <button id="close-cart" class="close-btn">&times;</button>
-        </div>
-
-        <div id="cart-items-container">
-            <p class="empty-msg">Il tuo carrello è vuoto.</p>
-        </div>
-
-        <div class="drawer-footer">
-            <div class="total-section">
-                <span>TOTALE</span>
-                <span id="cart-total">€0.00</span>
-            </div>
-            <button class="order-btn">Richiedi disponibilità</button>
-        </div>
-    </div>
-
-    <header>
-        <nav>
-            <ul class="nav-links">
-                <li><a href="pages/catalogo.html">Catalogo</a></li>
-                <li><a href="pages/storia.html">Chi siamo</a></li>
-            </ul>
-
-            <div class="logo">
-                <img src="images/logo/logo.jpeg" alt="logo brand">
-            </div>
-
-            <ul class="nav-cart">
-                <li><a href="#" class="open-cart-trigger">Carrello (0)</a></li>
-            </ul>
-
-            <button id="menu-toggle" class="menu-toggle" aria-label="Apri menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </nav>
-    </header>
-
-    <div id="menu-overlay" class="menu-overlay"></div>
-    <div id="mobile-menu" class="mobile-menu">
-        <ul>
-            <li><a href="pages/catalogo.html">Catalogo</a></li>
-            <li><a href="pages/storia.html">Chi siamo</a></li>
-        </ul>
-    </div>
+<body data-page="home">
 
     <main>
-        <section class="hero">
-            <img src="images/banner.png" alt="POMATA Clothing">
+        <section class="hero hero-home">
+            <img src="images/banner.png" alt="Ragazzi che indossano felpa e t-shirt POMATA">
             <div class="hero-content">
-                <h1>Per ogni<br>occasione</h1>
-                <p>Felpe streetwear disegnate e stampate con cura. Piccoli lotti, grafiche originali, zero compromessi.</p>
-                <a href="pages/catalogo.html" class="btn">Scopri la collezione</a>
+                <h1 class="sr-only">POMATA Clothing — per ogni occasione</h1>
+                <a href="pages/felpe.html" class="pill pill-hero">Scopri la collezione</a>
             </div>
         </section>
 
-        <div class="marquee">
-            <div class="marquee-track">
-                <span>POMATA CLOTHING &mdash; STREETWEAR ITALIANO &mdash; EDIZIONI LIMITATE &mdash; PER OGNI OCCASIONE &mdash;</span>
-                <span>POMATA CLOTHING &mdash; STREETWEAR ITALIANO &mdash; EDIZIONI LIMITATE &mdash; PER OGNI OCCASIONE &mdash;</span>
-                <span>POMATA CLOTHING &mdash; STREETWEAR ITALIANO &mdash; EDIZIONI LIMITATE &mdash; PER OGNI OCCASIONE &mdash;</span>
+        <section class="container section">
+            <div class="section-title">
+                <div class="section-title-text">
+                    <h2>Per ogni occasione</h2>
+                    <p>Streetwear disegnato a mano, stampato in piccoli lotti.</p>
+                </div>
+                <span class="section-rule"></span>
             </div>
-        </div>
 
-        <section class="before-product">
-            <h3>In evidenza</h3>
-            <p class="section-sub">Le felpe del momento, disponibili in taglie XS&ndash;XXL.</p>
-        </section>
-        <section class="product-grid" id="featured-grid"></section>
+            <div class="feature-rows">
+                <article class="feature-row">
+                    <a href="pages/felpe.html" class="feature-row-image">
+                        <img src="images/felpa-fiore-back.webp" alt="Felpa POMATA Nel Fiore dei Miei Drammi" loading="lazy">
+                    </a>
+                    <div class="feature-row-text">
+                        <span class="eyebrow">Collezione</span>
+                        <h3>Felpe</h3>
+                        <p>Grafiche originali, nate da disegni fatti a mano e stampate con cura. Capi pensati per durare oltre una stagione.</p>
+                        <a href="pages/felpe.html" class="pill">Vedi le felpe</a>
+                    </div>
+                </article>
 
-        <section class="split-section">
-            <img src="images/felpa-fiore-back.webp" alt="Dettaglio felpa POMATA">
-            <div class="split-text">
-                <span class="eyebrow">Chi siamo</span>
-                <h2>Non solo felpe.</h2>
-                <p>POMATA nasce dalla voglia di raccontare qualcosa di vero attraverso i vestiti: grafiche disegnate a mano, stampe curate nei minimi dettagli, capi pensati per durare oltre una stagione.</p>
-                <a href="pages/storia.html" class="btn btn-dark">Scopri la nostra storia</a>
+                <article class="feature-row">
+                    <a href="pages/t-shirt.html" class="feature-row-image">
+                        <img src="images/banner.png" alt="T-shirt POMATA indossata" loading="lazy" style="object-position: 62% 30%">
+                    </a>
+                    <div class="feature-row-text">
+                        <span class="eyebrow">Collezione</span>
+                        <h3>T-shirt</h3>
+                        <p>Il logo POMATA, essenziale e riconoscibile. La base perfetta per ogni giorno, dalla mattina alla sera.</p>
+                        <a href="pages/t-shirt.html" class="pill">Vedi le t-shirt</a>
+                    </div>
+                </article>
+
+                <article class="feature-row">
+                    <a href="pages/look-book.html" class="feature-row-image">
+                        <img src="images/felpa-bere-back.webp" alt="Look-Book POMATA" loading="lazy">
+                    </a>
+                    <div class="feature-row-text">
+                        <span class="eyebrow">Ispirazione</span>
+                        <h3>Look-Book</h3>
+                        <p>Come indossiamo POMATA: scatti, abbinamenti e dietro le quinte delle nostre collezioni.</p>
+                        <a href="pages/look-book.html" class="pill">Sfoglia il look-book</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="story-box">
+                <div class="story-box-image">
+                    <img src="images/fekpa-fiore-front.webp" alt="Dettaglio felpa POMATA" loading="lazy">
+                </div>
+                <div class="story-box-text">
+                    <h2 class="rule-title"><span>Non solo felpe</span></h2>
+                    <p>POMATA nasce dalla voglia di raccontare qualcosa di vero attraverso i vestiti: grafiche disegnate a mano, stampe curate nei minimi dettagli, capi pensati per durare oltre una stagione.</p>
+                    <a href="pages/storia.html" class="pill pill-dark">Scopri la nostra storia</a>
+                </div>
             </div>
         </section>
     </main>
 
-    <div class="overlay-info" style="display:none">
-        <div class="modal-content">
-            <span id="close-modal"><strong>&times;</strong></span>
-            <h2>Dati per la richiesta</h2>
-            <form id="order-from" action="https://formspree.io/f/xwvwwkng" method="POST">
-                <input type="text" name="Nome" placeholder="Nome e Cognome" required>
-                <input type="text" name="Indirizzo" placeholder="Indirizzo completo" required>
-                <input type="email" name="email" placeholder="Indirizzo Email" required>
-                <input type="tel" name="Telefono" placeholder="Cellulare" required>
-                <input type="hidden" name="Totale" id="modal-total-input">
-
-                <p>Totale Ordine: <span id="total-info">€0.00</span></p>
-                <button type="submit" class="confirm-btn">Invia richiesta</button>
-            </form>
-        </div>
-    </div>
-
-    <footer>
-        <div class="content-footer">
-            <img src="images/logo/logo-piccolo.png" alt="logo-piccolo">
-            <h1>Per ogni occasione</h1>
-            <div class="link-footer">
-                <h2>Link utili</h2>
-                <ul style="list-style: none; padding: 0; margin: 0;">
-                    <li><a href="pages/storia.html">Scopri chi siamo</a></li>
-                    <li><a href="pages/catalogo.html">Catalogo</a></li>
-                    <li><a href="#" class="open-cart-trigger">Carrello</a></li>
-                </ul>
-            </div>
-        </div>
-        <p class="footer-bottom">&copy; 2026 POMATA Clothing. Tutti i diritti riservati.</p>
-    </footer>
-
+    <script src="js/layout.js"></script>
     <script src="js/products.js"></script>
     <script src="js/script.js"></script>
 </body>

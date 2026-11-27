@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Look-Book | POMATA CLOTHING</title>
+    <meta name="description" content="Il Look-Book POMATA Clothing: scatti e abbinamenti delle nostre collezioni.">
+    <link rel="icon" href="../images/logo/logo-piccolo.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-gray" data-page="lookbook">
+
+    <main>
+        <section class="hero hero-small">
+            <img src="../images/banner.png" alt="" style="object-position: center 40%">
+            <div class="hero-content">
+                <h1>Look-Book</h1>
+                <p>Come indossiamo POMATA.</p>
+            </div>
+        </section>
+
+        <section class="container section">
+            <div class="section-title reverse">
+                <div class="section-title-text">
+                    <h2>Gli scatti</h2>
+                    <p>Collezione 2026</p>
+                </div>
+                <span class="section-rule"></span>
+            </div>
+
+            <!-- Le foto si modificano nell'array LOOKBOOK in js/products.js -->
+            <div class="product-grid cols-3" id="lookbook-grid"></div>
+
+            <div class="text-block">
+                <h2>Dietro le quinte</h2>
+                <p>Il Look-Book raccoglie i nostri scatti: le felpe e le t-shirt POMATA indossate da chi le vive ogni giorno, tra amici, serate e momenti qualunque. Perché i vestiti, per noi, devono raccontare qualcosa.</p>
+                <p>Clicca su uno scatto per vedere il capo e aggiungerlo al carrello.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/layout.js"></script>
+    <script src="../js/products.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
